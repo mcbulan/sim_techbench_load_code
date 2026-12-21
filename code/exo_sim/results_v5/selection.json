@@ -1,0 +1,69 @@
+{
+ "rule": {
+  "results": [
+   "results_v5/GraphMamba_calib",
+   "results_v5/MambaOnly_calib",
+   "results_v5/TCN_Attn_calib",
+   "results_v5/LSTM_calib",
+   "results_v5/Transformer_calib"
+  ],
+  "out": "results_v5/selection",
+  "min_detect": 0.95,
+  "fa_budget": 0.1,
+  "auroc_tol": 0.01,
+  "lat_tie": 2.5
+ },
+ "candidates": [
+  {
+   "name": "GraphMamba_calib",
+   "model": "GraphMamba",
+   "params": 98985,
+   "auroc": 0.9972752454611474,
+   "detect": 0.8936170212765957,
+   "lat_med": 20.739999999999995,
+   "fa_ctrl": 0.02040816326530612,
+   "admissible": false
+  },
+  {
+   "name": "MambaOnly_calib",
+   "model": "MambaOnly",
+   "params": 98952,
+   "auroc": 0.9976088774857064,
+   "detect": 0.9148936170212766,
+   "lat_med": 17.950000000000003,
+   "fa_ctrl": 0.0,
+   "admissible": false
+  },
+  {
+   "name": "TCN_Attn_calib",
+   "model": "TCN_Attn",
+   "params": 94404,
+   "auroc": 0.9972066688389136,
+   "detect": 0.8936170212765957,
+   "lat_med": 19.490000000000002,
+   "fa_ctrl": 0.02040816326530612,
+   "admissible": false
+  },
+  {
+   "name": "LSTM_calib",
+   "model": "LSTM",
+   "params": 101832,
+   "auroc": 0.9972862578290917,
+   "detect": 0.851063829787234,
+   "lat_med": 19.630000000000003,
+   "fa_ctrl": 0.0,
+   "admissible": false
+  },
+  {
+   "name": "Transformer_calib",
+   "model": "Transformer",
+   "params": 101688,
+   "auroc": 0.9978962976732864,
+   "detect": 0.851063829787234,
+   "lat_med": 21.990000000000002,
+   "fa_ctrl": 0.0,
+   "admissible": false
+  }
+ ],
+ "selected": null
+}

@@ -1,0 +1,214 @@
+{
+ "per_seed": {
+  "GraphMamba": {
+   "0": {
+    "auroc": 0.9972752454611474,
+    "detect_rate": 0.8936170212765957,
+    "latency_median_s": 20.739999999999995,
+    "false_alarm_ctrl_session_rate": 0.02040816326530612,
+    "F_mae": 0.030382219702005386,
+    "cause_macro_f1": 0.8534281791732173,
+    "pose_r2_mean": 0.3925928178816065,
+    "acc_exact": 0.7589820359281437,
+    "acc_within1": 0.9955089820359282,
+    "mae_level": 0.24550898203592814,
+    "qw_kappa": 0.8985184673274028
+   },
+   "101": {
+    "auroc": 0.9974767552280193,
+    "detect_rate": 0.8723404255319149,
+    "latency_median_s": 19.61,
+    "false_alarm_ctrl_session_rate": 0.0,
+    "F_mae": 0.03330567851662636,
+    "cause_macro_f1": 0.8345726332524047,
+    "pose_r2_mean": 0.38431097930180796,
+    "acc_exact": 0.751122754491018,
+    "acc_within1": 0.9849051896207585,
+    "mae_level": 0.26397205588822353,
+    "qw_kappa": 0.8828779150694905
+   },
+   "202": {
+    "auroc": 0.9976077614262473,
+    "detect_rate": 0.9361702127659575,
+    "latency_median_s": 15.730000000000004,
+    "false_alarm_ctrl_session_rate": 0.02040816326530612,
+    "F_mae": 0.0306840892881155,
+    "cause_macro_f1": 0.8509466428862265,
+    "pose_r2_mean": 0.40149259953665284,
+    "acc_exact": 0.7436377245508982,
+    "acc_within1": 0.9952594810379242,
+    "mae_level": 0.2611027944111776,
+    "qw_kappa": 0.8908445748949423
+   },
+   "303": {
+    "auroc": 0.9975727799375756,
+    "detect_rate": 0.9148936170212766,
+    "latency_median_s": 16.47,
+    "false_alarm_ctrl_session_rate": 0.02040816326530612,
+    "F_mae": 0.032543785870075226,
+    "cause_macro_f1": 0.8427275395685202,
+    "pose_r2_mean": 0.37798683200752436,
+    "acc_exact": 0.7339071856287425,
+    "acc_within1": 0.9925149700598802,
+    "mae_level": 0.27357784431137727,
+    "qw_kappa": 0.8839309350736687
+   }
+  },
+  "MambaOnly": {
+   "0": {
+    "auroc": 0.9976088774857064,
+    "detect_rate": 0.9148936170212766,
+    "latency_median_s": 17.950000000000003,
+    "false_alarm_ctrl_session_rate": 0.0,
+    "F_mae": 0.03274913132190704,
+    "cause_macro_f1": 0.87381208464283,
+    "pose_r2_mean": 0.5650299192641487,
+    "acc_exact": 0.7539920159680639,
+    "acc_within1": 0.9952594810379242,
+    "mae_level": 0.25074850299401197,
+    "qw_kappa": 0.896722937657608
+   },
+   "101": {
+    "auroc": 0.9977799659131027,
+    "detect_rate": 0.9361702127659575,
+    "latency_median_s": 17.50500000000001,
+    "false_alarm_ctrl_session_rate": 0.0,
+    "F_mae": 0.0321614071726799,
+    "cause_macro_f1": 0.877144477011305,
+    "pose_r2_mean": 0.5347694083097192,
+    "acc_exact": 0.7587325349301397,
+    "acc_within1": 0.9961327345309381,
+    "mae_level": 0.24513473053892215,
+    "qw_kappa": 0.9006085180786391
+   },
+   "202": {
+    "auroc": 0.9973561423335042,
+    "detect_rate": 0.9148936170212766,
+    "latency_median_s": 17.11,
+    "false_alarm_ctrl_session_rate": 0.0,
+    "F_mae": 0.0326087586581707,
+    "cause_macro_f1": 0.8776036080415573,
+    "pose_r2_mean": 0.5518407688956005,
+    "acc_exact": 0.7622255489021956,
+    "acc_within1": 0.9947604790419161,
+    "mae_level": 0.24301397205588823,
+    "qw_kappa": 0.9008617743003233
+   },
+   "303": {
+    "auroc": 0.9972990314783698,
+    "detect_rate": 0.9148936170212766,
+    "latency_median_s": 16.870000000000005,
+    "false_alarm_ctrl_session_rate": 0.0,
+    "F_mae": 0.03455575928092003,
+    "cause_macro_f1": 0.8694802432064684,
+    "pose_r2_mean": 0.5491381602163304,
+    "acc_exact": 0.7386477045908184,
+    "acc_within1": 0.9961327345309381,
+    "mae_level": 0.2652195608782435,
+    "qw_kappa": 0.8907502021173285
+   }
+  }
+ },
+ "selection": {
+  "rule": {
+   "results": [
+    "results_v5/GraphMamba_calib",
+    "results_v5/MambaOnly_calib",
+    "results_v5_seeds/GraphMamba_calib_s101/",
+    "results_v5_seeds/GraphMamba_calib_s202/",
+    "results_v5_seeds/GraphMamba_calib_s303/",
+    "results_v5_seeds/MambaOnly_calib_s101/",
+    "results_v5_seeds/MambaOnly_calib_s202/",
+    "results_v5_seeds/MambaOnly_calib_s303/"
+   ],
+   "out": "results_v5_seeds/selection",
+   "min_detect": 0.95,
+   "fa_budget": 0.1,
+   "auroc_tol": 0.01,
+   "lat_tie": 2.5
+  },
+  "candidates": [
+   {
+    "name": "GraphMamba_calib",
+    "model": "GraphMamba",
+    "params": 98985,
+    "auroc": 0.9972752454611474,
+    "detect": 0.8936170212765957,
+    "lat_med": 20.739999999999995,
+    "fa_ctrl": 0.02040816326530612,
+    "admissible": false
+   },
+   {
+    "name": "MambaOnly_calib",
+    "model": "MambaOnly",
+    "params": 98952,
+    "auroc": 0.9976088774857064,
+    "detect": 0.9148936170212766,
+    "lat_med": 17.950000000000003,
+    "fa_ctrl": 0.0,
+    "admissible": false
+   },
+   {
+    "name": "GraphMamba_calib_s101",
+    "model": "GraphMamba",
+    "params": 98985,
+    "auroc": 0.9974767552280193,
+    "detect": 0.8723404255319149,
+    "lat_med": 19.61,
+    "fa_ctrl": 0.0,
+    "admissible": false
+   },
+   {
+    "name": "GraphMamba_calib_s202",
+    "model": "GraphMamba",
+    "params": 98985,
+    "auroc": 0.9976077614262473,
+    "detect": 0.9361702127659575,
+    "lat_med": 15.730000000000004,
+    "fa_ctrl": 0.02040816326530612,
+    "admissible": false
+   },
+   {
+    "name": "GraphMamba_calib_s303",
+    "model": "GraphMamba",
+    "params": 98985,
+    "auroc": 0.9975727799375756,
+    "detect": 0.9148936170212766,
+    "lat_med": 16.47,
+    "fa_ctrl": 0.02040816326530612,
+    "admissible": false
+   },
+   {
+    "name": "MambaOnly_calib_s101",
+    "model": "MambaOnly",
+    "params": 98952,
+    "auroc": 0.9977799659131027,
+    "detect": 0.9361702127659575,
+    "lat_med": 17.50500000000001,
+    "fa_ctrl": 0.0,
+    "admissible": false
+   },
+   {
+    "name": "MambaOnly_calib_s202",
+    "model": "MambaOnly",
+    "params": 98952,
+    "auroc": 0.9973561423335042,
+    "detect": 0.9148936170212766,
+    "lat_med": 17.11,
+    "fa_ctrl": 0.0,
+    "admissible": false
+   },
+   {
+    "name": "MambaOnly_calib_s303",
+    "model": "MambaOnly",
+    "params": 98952,
+    "auroc": 0.9972990314783698,
+    "detect": 0.9148936170212766,
+    "lat_med": 16.870000000000005,
+    "fa_ctrl": 0.0,
+    "admissible": false
+   }
+  ],
+  "selected": null
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "GraphMamba_calib_ep60": {
+  "n_sessions": 96,
+  "n_windows": 16032,
+  "auroc": 0.9976256096583785,
+  "f1": 0.9582683665046318,
+  "F_mae": 0.025683259591460228,
+  "Ffore_mae": 0.035201769322156906,
+  "cause_macro_f1": 0.895219609183774,
+  "cause_conf": [
+   [
+    7208,
+    20,
+    103
+   ],
+   [
+    9,
+    72,
+    11
+   ],
+   [
+    27,
+    20,
+    8562
+   ]
+  ],
+  "fpr_window_persistent_nonfatigue": 0.028998438545616775,
+  "fpr_window_transient_nonfatigue": 0.029850746268656716,
+  "fpr_window_none_nonfatigue": 0.026251025430680888,
+  "pose_r2_mean": 0.475346245124378,
+  "n_fatigue_sessions": 47,
+  "n_control_sessions": 49,
+  "detect_rate": 0.851063829787234,
+  "latency_median_s": 16.409999999999997,
+  "latency_iqr_s": [
+   5.622499999999995,
+   25.2725
+  ],
+  "false_alarm_ctrl_session_rate": 0.02040816326530612,
+  "false_alarm_ctrl_per_hour": 0.17595307917888556,
+  "false_early_fat_sessions": 0.1702127659574468,
+  "false_alarm_voluntary_ctrl_rate": 0.0,
+  "by_scenario": {
+   "flat_ctrl_default": {
+    "n": 16,
+    "auroc": NaN,
+    "alarm_rate": 0.0,
+    "detect_rate": NaN,
+    "latency_median_s": NaN
+   },
+   "flat_ctrl_voluntary": {
+    "n": 16,
+    "auroc": NaN,
+    "alarm_rate": 0.0,
+    "detect_rate": NaN,
+    "latency_median_s": NaN
+   },
+   "flat_fat_default": {
+    "n": 16,
+    "auroc": 0.9863174909255898,
+    "alarm_rate": 1.0,
+    "detect_rate": 0.75,
+    "latency_median_s": 21.005000000000006
+   },
+   "flat_fat_voluntary": {
+    "n": 16,
+    "auroc": 0.9958276104549791,
+    "alarm_rate": 1.0,
+    "detect_rate": 0.9375,
+    "latency_median_s": 6.5
+   },
+   "uphill_ctrl_voluntary": {
+    "n": 16,
+    "auroc": NaN,
+    "alarm_rate": 0.0,
+    "detect_rate": NaN,
+    "latency_median_s": NaN
+   },
+   "uphill_fat_default": {
+    "n": 16,
+    "auroc": 0.9884480986173309,
+    "alarm_rate": 1.0,
+    "detect_rate": 0.8666666666666667,
+    "latency_median_s": 16.349999999999994
+   }
+  }
+ },
+ "MambaOnly_calib_ep60": {
+  "n_sessions": 96,
+  "n_windows": 16032,
+  "auroc": 0.9978520302211463,
+  "f1": 0.9636245232114615,
+  "F_mae": 0.025981847196817398,
+  "Ffore_mae": 0.03544639050960541,
+  "cause_macro_f1": 0.8921863856179515,
+  "cause_conf": [
+   [
+    7225,
+    16,
+    90
+   ],
+   [
+    7,
+    70,
+    15
+   ],
+   [
+    38,
+    23,
+    8548
+   ]
+  ],
+  "fpr_window_persistent_nonfatigue": 0.017175998215480704,
+  "fpr_window_transient_nonfatigue": 0.014925373134328358,
+  "fpr_window_none_nonfatigue": 0.017227235438884332,
+  "pose_r2_mean": 0.6621145016358575,
+  "n_fatigue_sessions": 47,
+  "n_control_sessions": 49,
+  "detect_rate": 0.9574468085106383,
+  "latency_median_s": 18.97,
+  "latency_iqr_s": [
+   1.6699999999999875,
+   33.400000000000006
+  ],
+  "false_alarm_ctrl_session_rate": 0.0,
+  "false_alarm_ctrl_per_hour": 0.0,
+  "false_early_fat_sessions": 0.0851063829787234,
+  "false_alarm_voluntary_ctrl_rate": 0.0,
+  "by_scenario": {
+   "flat_ctrl_default": {
+    "n": 16,
+    "auroc": NaN,
+    "alarm_rate": 0.0,
+    "detect_rate": NaN,
+    "latency_median_s": NaN
+   },
+   "flat_ctrl_voluntary": {
+    "n": 16,
+    "auroc": NaN,
+    "alarm_rate": 0.0,
+    "detect_rate": NaN,
+    "latency_median_s": NaN
+   },
+   "flat_fat_default": {
+    "n": 16,
+    "auroc": 0.9903412221285973,
+    "alarm_rate": 1.0,
+    "detect_rate": 0.9375,
+    "latency_median_s": 22.149999999999977
+   },
+   "flat_fat_voluntary": {
+    "n": 16,
+    "auroc": 0.9931921735697602,
+    "alarm_rate": 1.0,
+    "detect_rate": 1.0,
+    "latency_median_s": 19.33
+   },
+   "uphill_ctrl_voluntary": {
+    "n": 16,
+    "auroc": NaN,
+    "alarm_rate": 0.0,
+    "detect_rate": NaN,
+    "latency_median_s": NaN
+   },
+   "uphill_fat_default": {
+    "n": 16,
+    "auroc": 0.9900944032443252,
+    "alarm_rate": 0.9375,
+    "detect_rate": 0.9333333333333333,
+    "latency_median_s": 17.15
+   }
+  }
+ }
+}

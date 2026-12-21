@@ -1,0 +1,38 @@
+{
+ "rule": {
+  "results": [
+   "results_v5_ep60/GraphMamba_calib_ep60",
+   "results_v5_ep60/MambaOnly_calib_ep60"
+  ],
+  "out": "results_v5_ep60/selection",
+  "min_detect": 0.95,
+  "fa_budget": 0.1,
+  "auroc_tol": 0.01,
+  "lat_tie": 2.5
+ },
+ "candidates": [
+  {
+   "name": "GraphMamba_calib_ep60",
+   "model": "GraphMamba",
+   "params": 98985,
+   "auroc": 0.9976256096583785,
+   "detect": 0.851063829787234,
+   "lat_med": 16.409999999999997,
+   "fa_ctrl": 0.02040816326530612,
+   "admissible": false,
+   "tied": false
+  },
+  {
+   "name": "MambaOnly_calib_ep60",
+   "model": "MambaOnly",
+   "params": 98952,
+   "auroc": 0.9978520302211463,
+   "detect": 0.9574468085106383,
+   "lat_med": 18.97,
+   "fa_ctrl": 0.0,
+   "admissible": true,
+   "tied": true
+  }
+ ],
+ "selected": "MambaOnly_calib_ep60"
+}

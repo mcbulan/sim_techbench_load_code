@@ -1,0 +1,36 @@
+{
+ "rule": {
+  "results": [
+   "results_v5_seeds/GraphMamba_calib_s101",
+   "results_v5_seeds/MambaOnly_calib_s101"
+  ],
+  "out": "results_v5_seeds/selection_s101",
+  "min_detect": 0.95,
+  "fa_budget": 0.1,
+  "auroc_tol": 0.01,
+  "lat_tie": 2.5
+ },
+ "candidates": [
+  {
+   "name": "GraphMamba_calib_s101",
+   "model": "GraphMamba",
+   "params": 98985,
+   "auroc": 0.9974767552280193,
+   "detect": 0.8723404255319149,
+   "lat_med": 19.61,
+   "fa_ctrl": 0.0,
+   "admissible": false
+  },
+  {
+   "name": "MambaOnly_calib_s101",
+   "model": "MambaOnly",
+   "params": 98952,
+   "auroc": 0.9977799659131027,
+   "detect": 0.9361702127659575,
+   "lat_med": 17.50500000000001,
+   "fa_ctrl": 0.0,
+   "admissible": false
+  }
+ ],
+ "selected": null
+}
